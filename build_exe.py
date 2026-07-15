@@ -1,0 +1,48 @@
+import os
+import shutil
+import subprocess
+import sys
+from pathlib import Path
+
+
+BASE_DIR = Path(__file__).resolve().parent
+ENTRY_FILE = BASE_DIR / "message_pusher_gui.py"
+CONFIG_FILE = BASE_DIR / "message_pusher_config.json"
+CACHE_FILE = BASE_DIR / "message_pusher_cache.json"
+APP_NAME = "message_pusher"
+
+
+def main() -> None:
+    if os.name != "nt":
+        print("如果最终要 .exe，请把这个目录放到 Windows 上运行 build_exe.py。")
+        return
+
+    command = [
+        sys.executable,
+        "-m",
+        "PyInstaller",
+        "--noconfirm",
+        "--noconsole",
+        "--name",
+        APP_NAME,
+        "--hidden-import",
+        "kafka",
+        "--hidden-import",
+        "paho.mqtt.client",
+        str(ENTRY_FILE),
+    ]
+
+    subprocess.run(command, cwd=BASE_DIR, check=True)
+
+    output_dir = BASE_DIR / "dist" / APP_NAME
+    output_dir.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(CONFIG_FILE, output_dir / CONFIG_FILE.name)
+
+    if CACHE_FILE.exists():
+        shutil.copy2(CACHE_FILE, output_dir / CACHE_FILE.name)
+
+    print(f"打包完成：{output_dir}")
+
+
+if __name__ == "__main__":
+    main()

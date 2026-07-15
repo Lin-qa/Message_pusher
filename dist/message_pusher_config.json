@@ -1,0 +1,30 @@
+{
+  "push_target": "mqtt",
+  "message_count": 10,
+  "send_interval_seconds": 1,
+  "message": {
+    "name_prefix": "测试数据"
+  },
+  "kafka": {
+    "bootstrap_servers": [
+      "localhost:9092"
+    ],
+    "topic": "test-topic",
+    "key_prefix": "test-key",
+    "retries": 3,
+    "acks": "all",
+    "send_timeout_seconds": 10
+  },
+  "mqtt": {
+    "host": "localhost",
+    "port": 1883,
+    "topic": "test/topic",
+    "client_id": "python-message-pusher",
+    "username": null,
+    "password": null,
+    "use_tls": false,
+    "qos": 1,
+    "retain": false,
+    "keepalive": 60
+  }
+}
