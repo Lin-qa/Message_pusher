@@ -1258,7 +1258,7 @@
 		</data>
 		<key>Resources/base_library.zip</key>
 		<data>
-		RSuMPt03zY4yJmxhz45Y1OfJ4js=
+		vxzjISkA0WIxvjeYND3jzzNCP1w=
 		</data>
 		<key>Resources/icon-windowed.icns</key>
 		<data>
@@ -1328,6 +1328,24 @@
 			<key>requirement</key>
 			<string>cdhash H"7613946fac7ff685bd7d2afca87cc13d6d0f5c74"</string>
 		</dict>
+		<key>Frameworks/libexpat.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			LeppdfivLbvuZ8fGa/1Zdy7jpVE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"2dea6975f8af2dbbee67c7c66bfd59772ee3a551"</string>
+		</dict>
+		<key>Frameworks/libffi.8.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			43gS7aYnbOpeFHd5CpcyC7pcZwc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e37812eda6276cea5e1477790a97320bba5c6707"</string>
+		</dict>
 		<key>Frameworks/liblzma.5.dylib</key>
 		<dict>
 			<key>cdhash</key>
@@ -1391,10 +1409,28 @@
 			<key>requirement</key>
 			<string>cdhash H"e66c5f5df3514d2e3c6974bca5485d3b7ea8a72c"</string>
 		</dict>
+		<key>Frameworks/libzstd.1.dylib</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			hgEf/YuCL/aTqIXO4nvx4Sm4SCQ=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"86011ffd8b822ff693a885cee27bf1e129b84824"</string>
+		</dict>
 		<key>Frameworks/python3.13</key>
 		<dict>
 			<key>symlink</key>
 			<string>python3__dot__13</string>
+		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_asyncio.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			T9uS07DW9kcuKgM5jVAIXNcTVlY=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"4fdb92d3b0d6f6472e2a03398d50085cd7135656"</string>
 		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_bisect.cpython-313-darwin.so</key>
 		<dict>
@@ -1495,6 +1531,15 @@
 			<key>requirement</key>
 			<string>cdhash H"de900d2b6042b8eac190ea3347a6a96ef4cfe1a0"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_ctypes.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			OPLB6VOmSoeLW20bMcXBf53y8Vk=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"38f2c1e953a64a878b5b6d1b31c5c17f9df2f159"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_datetime.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1567,6 +1612,15 @@
 			<key>requirement</key>
 			<string>cdhash H"073a5761aa856a9dfd508ca857eb21c8bbe2f39d"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_multiprocessing.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			oansRnovGdjbKSNLf5FBz5VREEM=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"a1a9ec467a2f19d8db29234b7f9141cf95511043"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_opcode.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1585,6 +1639,15 @@
 			<key>requirement</key>
 			<string>cdhash H"c8c3862fcb4ec9008fd76c0d38ec2f942060c208"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_posixshmem.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			4ywYIPuf7XpGMmRKdZswTaSRQOc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"e32c1820fb9fed7a4632644a759b304da49140e7"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_posixsubprocess.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1594,6 +1657,15 @@
 			<key>requirement</key>
 			<string>cdhash H"c265caab93c8b4697bff918e74259c80de0d2a18"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_queue.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			KdevaW6bWFdrgQb8lGBa/Ix3tls=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"29d7af696e9b58576b8106fc94605afc8c77b65b"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_random.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1602,6 +1674,15 @@
 			</data>
 			<key>requirement</key>
 			<string>cdhash H"830ff6717df9779ba77a486a4f51c90037e6ca76"</string>
+		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_scproxy.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fH3LJXk5+YgKyyv1s17y3WRoTgg=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7c7dcb257939f9880acb2bf5b35ef2dd64684e08"</string>
 		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/_sha1.cpython-313-darwin.so</key>
 		<dict>
@@ -1675,6 +1756,15 @@
 			<key>requirement</key>
 			<string>cdhash H"1ede0985bb5fa9d8d3aef845b346dc4df3bcef3e"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/_uuid.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			fosmLoz2sJvHslh9wcRgnp8y0R4=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"7e8b262e8cf6b09bc7b2587dc1c4609e9f32d11e"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/array.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1720,6 +1810,24 @@
 			<key>requirement</key>
 			<string>cdhash H"b629be26f69b2b4cc1f7fce0ecc1a65d51ab2e03"</string>
 		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/mmap.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			iY03MdSJvvs12hCDroaHbpcWW+0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"898d3731d489befb35da1083ae86876e97165bed"</string>
+		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/pyexpat.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			jEs9D5qzg4c6qvz18fPrwYYUg5o=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"8c4b3d0f9ab383873aaafcf5f1f3ebc18614839a"</string>
+		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/resource.cpython-313-darwin.so</key>
 		<dict>
 			<key>cdhash</key>
@@ -1737,6 +1845,15 @@
 			</data>
 			<key>requirement</key>
 			<string>cdhash H"59c2cc4aa9c75711eed6627b3d930cf61c3ab3c7"</string>
+		</dict>
+		<key>Frameworks/python3__dot__13/lib-dynload/termios.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			2YgYrh0hBdNMWZ/aELmV/V0+f4s=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"d98818ae1d2105d34c599fda10b995fd5d3e7f8b"</string>
 		</dict>
 		<key>Frameworks/python3__dot__13/lib-dynload/unicodedata.cpython-313-darwin.so</key>
 		<dict>
@@ -1760,6 +1877,33 @@
 		<dict>
 			<key>symlink</key>
 			<string>../Resources/tcl8</string>
+		</dict>
+		<key>Frameworks/xxhash/_xxhash.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			DZFZsEdQahwKJfhm4XutG47n/k0=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"0d9159b047506a1c0a25f866e17bad1b8ee7fe4d"</string>
+		</dict>
+		<key>Frameworks/zstandard/_cffi.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			FomTnYoNY+AyftAfSZs8OkPSQxE=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"1689939d8a0d63e0327ed01f499b3c3a43d24311"</string>
+		</dict>
+		<key>Frameworks/zstandard/backend_c.cpython-313-darwin.so</key>
+		<dict>
+			<key>cdhash</key>
+			<data>
+			aOpeO37hhuRns1QVUHPkTpm1bJc=
+			</data>
+			<key>requirement</key>
+			<string>cdhash H"68ea5e3b7ee186e467b354155073e44e99b56c97"</string>
 		</dict>
 		<key>Resources/_tcl_data/auto.tcl</key>
 		<dict>
@@ -3956,7 +4100,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			IACOYmZSxpChbga32O/nFHX+B3q2YZ0SeJejyZJcElw=
+			2R03a8K6hZHF2z01ktltLmCGHXNDR5LdsO5wfRNaLfs=
 			</data>
 		</dict>
 		<key>Resources/icon-windowed.icns</key>
@@ -3975,6 +4119,16 @@
 		<dict>
 			<key>symlink</key>
 			<string>../Frameworks/libcrypto.3.dylib</string>
+		</dict>
+		<key>Resources/libexpat.1.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/libexpat.1.dylib</string>
+		</dict>
+		<key>Resources/libffi.8.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/libffi.8.dylib</string>
 		</dict>
 		<key>Resources/liblzma.5.dylib</key>
 		<dict>
@@ -4010,6 +4164,11 @@
 		<dict>
 			<key>symlink</key>
 			<string>../Frameworks/libz.1.dylib</string>
+		</dict>
+		<key>Resources/libzstd.1.dylib</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/libzstd.1.dylib</string>
 		</dict>
 		<key>Resources/python3.13</key>
 		<dict>
@@ -4064,6 +4223,16 @@
 			<data>
 			jyCCyZfGH88Crw5hxq4N+O7+084mh6PtXzQ6Y65KMQ8=
 			</data>
+		</dict>
+		<key>Resources/xxhash</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/xxhash</string>
+		</dict>
+		<key>Resources/zstandard</key>
+		<dict>
+			<key>symlink</key>
+			<string>../Frameworks/zstandard</string>
 		</dict>
 	</dict>
 	<key>rules</key>

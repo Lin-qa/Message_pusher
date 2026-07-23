@@ -83,6 +83,8 @@ app 会读取 `dist` 目录下的配置文件。
 python build_app.py
 ```
 
+重新打包时，如果 `dist/message_pusher_config.json` 和 `dist/message_pusher_cache.json` 已经存在，脚本会保留原文件，不会用默认文件覆盖。
+
 ## Windows exe
 
 在 Windows 上运行：
@@ -98,6 +100,15 @@ dist/message_pusher/
 ```
 
 里面会包含 exe 和配置文件。
+
+exe 会读取自身同级目录下的：
+
+```text
+message_pusher_config.json
+message_pusher_cache.json
+```
+
+重新打包时，如果这两个文件已经存在，脚本会保留原文件，不会用默认文件覆盖。
 
 ## 注意
 

@@ -12,6 +12,15 @@ CACHE_FILE = BASE_DIR / "message_pusher_cache.json"
 APP_NAME = "message_pusher"
 
 
+def copy_default_file(source_file: Path, target_file: Path) -> None:
+    if target_file.exists():
+        print(f"保留已有文件：{target_file}")
+        return
+
+    shutil.copy2(source_file, target_file)
+    print(f"创建默认文件：{target_file}")
+
+
 def main() -> None:
     if os.name != "nt":
         print("如果最终要 .exe，请把这个目录放到 Windows 上运行 build_exe.py。")
@@ -22,6 +31,7 @@ def main() -> None:
         "-m",
         "PyInstaller",
         "--noconfirm",
+        "--clean",
         "--noconsole",
         "--name",
         APP_NAME,
@@ -36,10 +46,10 @@ def main() -> None:
 
     output_dir = BASE_DIR / "dist" / APP_NAME
     output_dir.mkdir(parents=True, exist_ok=True)
-    shutil.copy2(CONFIG_FILE, output_dir / CONFIG_FILE.name)
+    copy_default_file(CONFIG_FILE, output_dir / CONFIG_FILE.name)
 
     if CACHE_FILE.exists():
-        shutil.copy2(CACHE_FILE, output_dir / CACHE_FILE.name)
+        copy_default_file(CACHE_FILE, output_dir / CACHE_FILE.name)
 
     print(f"打包完成：{output_dir}")
 
