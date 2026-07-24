@@ -87,6 +87,12 @@ python build_app.py
 
 ## Windows exe
 
+先在 Windows 的 Python 环境里安装依赖：
+
+```bash
+pip install -r requirements.txt
+```
+
 在 Windows 上运行：
 
 ```bash
@@ -109,6 +115,10 @@ message_pusher_cache.json
 ```
 
 重新打包时，如果这两个文件已经存在，脚本会保留原文件，不会用默认文件覆盖。
+
+如果 exe 启动时报 `No module named 'kafka'`，说明打包用的 Python 环境缺少 `kafka-python`，或不是安装依赖的同一个解释器。请在 PyCharm 里确认 `build_exe.py` 使用的解释器已经安装 `requirements.txt`。
+
+如果 exe 启动时报 `No module named 'kafka.protocol.schemas.resources'`，请重新运行最新版 `build_exe.py` 打包。脚本会强制收集 Kafka 的协议子模块和 schema 数据文件。
 
 ## 注意
 
